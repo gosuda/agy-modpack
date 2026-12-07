@@ -1,0 +1,16 @@
+{
+  "name": "agy-modpack",
+  "displayName": "Antigravity Modpack",
+  "version": "0.1.0",
+  "description": "One Antigravity plugin with 14 opt-in features: judge reviews, rule enforcement, external models, loop guard, diagrams, decision memory, and turn watchdog.",
+  "author": {
+    "name": "gosuda"
+  },
+  "repository": "https://github.com/gosuda/agy-modpack",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "/modpack status",
+    "/prio-review",
+    "/decisions"
+  ]
+}
