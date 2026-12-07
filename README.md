@@ -16,7 +16,11 @@ Antigravity (`agy` 1.5.25+) plugin providing 14 opt-in guardrails, external mode
 - Optional: `d2` on `PATH` for D2 validation/rendering (`nomnoml` is vendored and works offline)
 - Optional: `git` on `PATH` for `/prio-review`
 
-### Build, validate, and install
+### One-liner
+
+```agy plugin install https://github.com/gosuda/agy-modpack```
+
+### Build, validate, and install (advanced)
 
 ```sh
 ./scripts/build.sh
